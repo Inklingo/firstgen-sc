@@ -27,10 +27,10 @@ jobs:
       BUILD_CHANNEL: ${{ startsWith(github.ref, 'refs/tags/v') && 'release' || 'auto' }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: pip
@@ -53,7 +53,7 @@ jobs:
       # itself. The artifact root will contain content/ so users can extract
       # it straight into their patch loader.
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: splatoon-zh-hans-patch
           path: dist
@@ -68,7 +68,7 @@ jobs:
       contents: write
     steps:
       - name: Download artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: splatoon-zh-hans-patch
           path: artifact
