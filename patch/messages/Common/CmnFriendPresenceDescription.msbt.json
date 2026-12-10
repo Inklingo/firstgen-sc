@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "CmnFriendPresenceDescription.msbt",
+ "translations": {
+  "Comment": "正在一般比赛里大显身手！",
+  "Comment_Gachi": "正在真格比赛中检验实力！",
+  "Comment_Fest": "正在祭典比赛里尽情狂欢！",
+  "Comment_Private": "正在私人比赛中自由畅玩！",
+  "Comment_Party": "正在搭档比赛中认真对战！"
+ }
+}

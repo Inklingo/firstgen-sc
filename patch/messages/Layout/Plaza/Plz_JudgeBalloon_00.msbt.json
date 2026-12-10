@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_JudgeBalloon_00.msbt",
+ "translations": {
+  "T_Msg_00": "Z{{TAG:0.2.0}}ZZ{{TAG:0.2.1}}...",
+  "T_Msg_01": "嗯！"
+ }
+}

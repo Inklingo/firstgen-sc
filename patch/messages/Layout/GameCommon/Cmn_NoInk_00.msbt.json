@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "GameCommon/Cmn_NoInk_00.msbt",
+ "translations": {
+  "T_NoInk_00": "墨汁不足！",
+  "T_NoInk_01": "无法使用"
+ }
+}

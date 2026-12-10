@@ -1,0 +1,14 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_ItemMenu_00.msbt",
+ "translations": {
+  "L_ItemBtn_00-T_New_00": "NEW!",
+  "L_CustomIconBtn_00-T_Category_00": "头部装备",
+  "L_CustomIconBtn_00-T_New_00": "NEW!",
+  "L_CustomIconBtn_01-T_Category_00": "服装",
+  "L_CustomIconBtn_02-T_Category_00": "鞋子",
+  "L_KeyIcon_02-T_Info_00": "返回",
+  "L_KeyIcon_00-T_Info_00": "切换显示",
+  "L_ItemDetail_00-T_ExperoenceNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}"
+ }
+}

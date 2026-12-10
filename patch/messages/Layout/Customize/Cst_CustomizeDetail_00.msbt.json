@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "Customize/Cst_CustomizeDetail_00.msbt",
+ "translations": {
+  "L_ItemDetail_00-T_Sub_00": "次要武器",
+  "L_ItemDetail_00-T_Super_00": "特殊武器",
+  "L_ItemDetail_01-T_ExperoenceNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_ItemDetail_00-T_TotalScore_01": "{{TAG:2.5.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_ItemDetail_00-T_TotalScore_00": "累计涂墨面积"
+ }
+}

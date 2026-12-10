@@ -1,0 +1,9 @@
+{
+ "schema": 2,
+ "file": "Customize/Cst_CustomizeInfo_00.msbt",
+ "translations": {
+  "000": "特殊武器减少量：大",
+  "001": "特殊武器减少量：中",
+  "002": "特殊武器减少量：小"
+ }
+}

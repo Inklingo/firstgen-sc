@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "GameCommon/Cmn_ExpController_00.msbt",
+ "translations": {
+  "T_YButton_00": "镜头重置",
+  "T_LStick_00": "移动",
+  "T_RStick_00": "用{{TAG:0.2.0}}{{TAG:0.2.1}}左右环视",
+  "T_ZRButton_00": "墨汁发射",
+  "T_ZLButton_00": "鱿鱼",
+  "T_XButton_00": "跳跃",
+  "T_RButton_00": "炸弹"
+ }
+}

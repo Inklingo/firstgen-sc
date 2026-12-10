@@ -1,0 +1,9 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_NextDuel_00.msbt",
+ "translations": {
+  "T_Num_00": "{{TAG:2.7.0}}",
+  "T_Next_00": "距离下一个气球",
+  "T_Unit_00": "秒"
+ }
+}

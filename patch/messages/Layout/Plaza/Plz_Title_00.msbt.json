@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_Title_00.msbt",
+ "no_wrap": ["T_Nintendo_00", "T_Version_00"],
+ "translations": {
+  "T_Nintendo_00": "© 2015　Nintendo\n© {{BUILD_YEAR}}　Inklingo",
+  "T_Press_00": "{{TAG:0.2.0}}Press{{TAG:0.2.1}}\n{{TAG:1.6.0}}+{{TAG:1.7.0}}",
+  "T_Version_00": "Ver.{{TAG:3.0.0}}\nZH {{BUILD_VERSION}}"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "schema": 2,
+ "file": "Show/Show_SelectWeapon_00.msbt",
+ "translations": {
+  "T_Header_00": "选择武器，开始对战！",
+  "L_eShopBtn_00-T_Btn_00": "{{TAG:1.10.0}}{{TAG:0.2.0}}马上{{TAG:0.2.1}}{{TAG:0.2.2}}购买！{{TAG:0.2.3}}{{TAG:0.2.4}}{{TAG:0.3.0}}\n（前往购买画面）{{/TAG:0.3.0}}{{TAG:0.2.5}}",
+  "L_KeyIcon_00-T_Info_00": "确认规则",
+  "L_KeyIcon_01-T_Info_00": "操作练习",
+  "L_KeyIcon_02-T_Info_00": "镜头选项",
+  "L_eShopBtn_00-T_Btn_01": "已购买！\n{{TAG:0.2.0}}非常感谢～{{TAG:0.2.1}}",
+  "T_Info_01": "该装备无法继承到正式版。\n仅在完成披露试射会期间外观会发生变化。",
+  "T_Info_00": "在Nintendo eShop预购的话，\n玩家的装备外观{{TAG:0.2.0}}只会在试射会期间{{TAG:0.2.1}}发生变化哦！"
+ }
+}

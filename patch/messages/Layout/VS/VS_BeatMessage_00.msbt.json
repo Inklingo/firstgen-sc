@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "VS/VS_BeatMessage_00.msbt",
+ "translations": {
+  "T_Num_00": "击倒了{{TAG:3.1.0}}！"
+ }
+}

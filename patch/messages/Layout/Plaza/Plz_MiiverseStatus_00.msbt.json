@@ -1,0 +1,18 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_MiiverseStatus_00.msbt",
+ "translations": {
+  "L_KeyIcon_00-T_Info_00": "预订装备",
+  "L_Gear_00-T_LevelNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_Gear_01-T_LevelNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_Gear_02-T_LevelNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_Status_00-L_Rank_00-T_RankNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_Status_00-L_Rank_00-T_RankHeader_00": "等级",
+  "L_Status_00-L_Rank_00-T_Rank_00": "{{TAG:2.1.0}}",
+  "L_Status_00-L_Udemae_00-T_UdemaeHeader_00": "技术",
+  "L_Status_00-L_Udemae_00-T_UdemaNum_00": "{{TAG:2.1.0}}",
+  "T_A_00": "鱿型",
+  "L_Status_00-T_TotalScore_00": "累计涂墨面积",
+  "L_Status_00-T_TotalScore_01": "{{TAG:2.5.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}"
+ }
+}

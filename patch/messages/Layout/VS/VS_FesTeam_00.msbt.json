@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "VS/VS_FesTeam_00.msbt",
+ "translations": {
+  "T_MyTeam_00": "{{TAG:0.2.0}}推测 {{TAG:0.2.1}}{{TAG:0.2.2}}{{TAG:2.4.0}}{{TAG:0.2.3}}{{TAG:0.2.4}} {{TAG:4.3.0}}祭典力量{{TAG:0.2.5}}",
+  "T_RivalTeam_00": "{{TAG:0.2.0}}推算{{TAG:0.2.1}}{{TAG:0.2.2}}{{TAG:2.4.0}}{{TAG:0.2.3}}{{TAG:0.2.4}} {{TAG:4.3.0}}力量{{TAG:0.2.5}}",
+  "T_MyTeamNum_00": "× {{TAG:2.1.0}}",
+  "T_RivaTeamNum_00": "× {{TAG:2.1.0}}"
+ }
+}

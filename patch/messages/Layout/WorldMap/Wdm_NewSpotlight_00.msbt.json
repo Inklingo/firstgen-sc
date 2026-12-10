@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "WorldMap/Wdm_NewSpotlight_00.msbt",
+ "translations": {
+  "T_Msg_00": "可以用{{TAG:1.8.0}}切换炸弹哦！"
+ }
+}

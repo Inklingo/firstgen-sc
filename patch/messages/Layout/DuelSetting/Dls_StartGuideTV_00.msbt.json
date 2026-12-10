@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "file": "DuelSetting/Dls_StartGuideTV_00.msbt",
+ "translations": {
+  "001": "请连接控制器，然后按下 {{TAG:0.3.0}}{{TAG:0.2.0}}ZL{{TAG:0.2.1}}+{{TAG:0.2.2}}ZR{{TAG:0.2.3}}{{/TAG:0.3.0}}。",
+  "002": "请选择Wii传统控制器的种类{{TAG:0.2.0}}{{TAG:0.3.0}}\n（会自动设置推荐的按键操作）{{/TAG:0.3.0}}{{TAG:0.2.1}}",
+  "T_SubText_00": "使用{{TAG:1.14.0}}操作的人，请看手边的画面。",
+  "T_VS_00": "VS",
+  "L_SGWindow_00-L_CCBtn_01-T_Deveice_00": "Wii传统控制器PRO",
+  "L_SGWindow_00-L_CCBtn_00-T_Deveice_00": "Wii传统控制器",
+  "L_SGWindow_00-L_CCConnect_00-T_OK_00": "OK！",
+  "L_SGWindow_00-L_CCConnect_01-T_OK_00": "OK！",
+  "L_SGWindow_00-L_CCBtn_00-T_Squid_00": "鱿鱼",
+  "L_SGWindow_00-L_CCBtn_00-T_Move_00": "移动",
+  "L_SGWindow_00-L_CCBtn_00-T_Jump_00": "跳跃",
+  "L_SGWindow_00-L_CCBtn_00-T_Ink_00": "墨汁发射",
+  "L_SGWindow_00-L_CCBtn_00-T_Camera_00": "重置镜头",
+  "L_SGWindow_00-L_CCBtn_00-T_Bom_00": "次要武器",
+  "L_SGWindow_00-L_CCBtn_01-T_Squid_01": "鱿鱼",
+  "L_SGWindow_00-L_CCBtn_01-T_Move_01": "移动",
+  "L_SGWindow_00-L_CCBtn_01-T_Jump_01": "跳跃",
+  "L_SGWindow_00-L_CCBtn_01-T_Ink_01": "墨汁发射",
+  "L_SGWindow_00-L_CCBtn_01-T_Camera_01": "重置镜头",
+  "L_SGWindow_00-L_CCBtn_01-T_Bom_01": "次要武器",
+  "L_SGWindow_00-T_Header_00": "{{TAG:0.2.0}}{{TAG:0.3.0}}对战道场{{/TAG:0.3.0}}{{TAG:0.2.1}}",
+  "L_SGWindow_00-T_Exp_00": "对战道场可以和好友两人进行１对１对战。\n使用{{TAG:1.38.0}}操作的人请看着手边的画面，\n另一个人则连接手柄，看着电视进行对战。",
+  "L_SGWindow_00-T_TV_00": "TV",
+  "L_SGWindow_00-L_CCConnect_01-T_Device_00": "Wii传统控制器",
+  "L_SGWindow_00-L_CCConnect_01-T_Device_01": "Wii传统控制器PRO",
+  "L_SGWindow_00-L_CCConnect_00-T_Device_02": "Wii U PRO控制器"
+ }
+}

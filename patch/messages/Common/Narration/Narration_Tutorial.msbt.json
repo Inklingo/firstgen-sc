@@ -1,0 +1,12 @@
+{
+ "schema": 2,
+ "file": "Narration/Narration_Tutorial.msbt",
+ "translations": {
+  "Tutorial_00": "你也想成为超鱿型的家伙吗？那就以眼前的{{TAG:0.3.0}}尚兴市{{/TAG:0.3.0}}为目标吧！",
+  "Tutorial_01": "说白了……你还差得远！先把超鱿型的动作刻进身体里！",
+  "Tutorial_ForShow_00": "你也想成为超鱿型的家伙吗？那就在对战中大显身手给我看！",
+  "Tutorial_ForShow_01": "说白了……你还差得远！先把超鱿型的动作刻进身体里！",
+  "Tutorial_ForKiosk_00": "你也想成为超鱿型的家伙吗？说白了……你还差得远！",
+  "Tutorial_ForKiosk_01": "先把超鱿型的动作刻进身体里！"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "ShootingRange/Shr_MainTV_00.msbt",
+ "translations": {
+  "L_SuperGauge_00-T_Press_00": "按下",
+  "L_SuperGauge_00-T_Max_00": "蓄力完成！",
+  "L_Info_01-T_Info_00": "更换武器",
+  "L_Info_00-T_Info_00": "放弃"
+ }
+}

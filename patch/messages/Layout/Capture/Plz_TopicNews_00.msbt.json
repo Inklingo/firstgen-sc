@@ -1,0 +1,27 @@
+{
+ "schema": 2,
+ "file": "Capture/Plz_TopicNews_00.msbt",
+ "translations": {
+  "002": "真格比赛",
+  "003": "真格区域",
+  "004": "真格塔楼",
+  "005": "真格鱼虎对战",
+  "T_Msg_00": "为了让大家更舒适地游玩，\n我们修正了部分游戏内容。\n详情请参阅《斯普拉遁》官方网站。",
+  "L_FesText_00-T_FesDays_00": "{{TAG:4.6.0}} - {{TAG:4.6.1}} 举办！",
+  "L_WeaponDeteal_00-T_Super_00": "特殊武器",
+  "L_WeaponDeteal_00-T_Sub_00": "次要武器",
+  "T_Victory_00": "胜利！",
+  "T_Wins_00": "胜率",
+  "L_Wins_00-T_Unit_00": "％",
+  "L_Votes_00-T_Unit_00": "％",
+  "L_Votes_01-T_Unit_00": "％",
+  "T_NumMultiply_00": "{{TAG:0.2.0}}×{{TAG:0.2.1}}{{TAG:2.0.0}}",
+  "T_NumMultiply_01": "{{TAG:0.2.0}}×{{TAG:0.2.1}}{{TAG:2.0.0}}",
+  "T_TotalResultTitle_00": "最终结果！",
+  "T_TotalMidle_00": "-",
+  "T_Votes_00": "得票率",
+  "L_Wins_01-T_Unit_00": "％",
+  "L_WeaponDeteal_00-T_TotalScore_00": "累计涂墨面积",
+  "L_WeaponDeteal_00-T_TotalScore_01": "０{{TAG:0.2.0}}p{{TAG:0.2.1}}"
+ }
+}

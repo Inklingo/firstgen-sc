@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "FestPower.msbt",
+ "translations": {
+  "FestPower": "{{TAG:4.3.0}}力量"
+ }
+}

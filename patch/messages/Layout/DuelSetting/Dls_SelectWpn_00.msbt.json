@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "DuelSetting/Dls_SelectWpn_00.msbt",
+ "translations": {
+  "L_KeyIconText_00-T_Info_00": "镜头选项",
+  "T_Sub_00": "次要武器"
+ }
+}

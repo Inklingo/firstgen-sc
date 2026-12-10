@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "Sequence/Cmn_SeqDRCStage_00.msbt",
+ "translations": {
+  "000": "正在准备举办\n请等待开放",
+  "001": "等级１０时解锁",
+  "T_ModeName_00": "一般比赛",
+  "T_ModeName_01": "真格比赛",
+  "T_FesTerm_00": "{{TAG:4.6.0}} - {{TAG:4.6.1}} 举办！",
+  "T_RuleHeader_00": "规则",
+  "T_Offline_00": "没有场地信息。\n要进行对战，需要连接互联网并接收最新消息。",
+  "T_VS_00": "VS",
+  "T_ModeName_02": "祭典比赛"
+ }
+}

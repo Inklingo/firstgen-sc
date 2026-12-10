@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Lobby/Lby_PartySelect_00.msbt",
+ "translations": {
+  "L_PartyBtn_02-T_Name_00": "４人小队",
+  "L_PartyBtn_01-T_Name_00": "3人队伍",
+  "L_PartyBtn_00-T_Name_00": "２人小队",
+  "T_Tag_00": "队伍 {{TAG:0.2.0}}VS{{TAG:0.2.1}} 队伍",
+  "T_Tag_01": "小队{{TAG:0.2.0}}　×　{{TAG:0.2.1}}２ {{TAG:0.2.2}}VS{{TAG:0.2.3}} 小队{{TAG:0.2.4}}　×　{{TAG:0.2.5}}２",
+  "T_Exp_00": "与其他4人队伍或3人队伍对战",
+  "T_Exp_01": "我方小队{{TAG:0.2.0}}×{{TAG:0.2.1}}２与对手小队{{TAG:0.2.2}}×{{TAG:0.2.3}}２随机组队对战"
+ }
+}

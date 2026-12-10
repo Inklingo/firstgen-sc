@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_GearDetail_00.msbt",
+ "translations": {
+  "000": "不买",
+  "001": "购买！",
+  "002": "取消",
+  "003": "增加能力槽！",
+  "004": "取消",
+  "005": "重新附加！",
+  "L_GearDetail_00-T_ExperoenceNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_LevelUp_00-T_Text_00": "增加能力槽",
+  "L_LevelUp_01-T_Text_00": "正在抽选装备能力"
+ }
+}

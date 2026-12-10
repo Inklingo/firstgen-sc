@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "MiniGame/Cmn_MiniGameTV_00.msbt",
+ "translations": {
+  "T_Msg_00": "请查看{{TAG:1.14.0}}"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "Mission/Msn_MainTV_00.msbt",
+ "translations": {
+  "L_SuperGauge_00-T_Max_00": "获得特殊武器！",
+  "L_SuperGauge_00-T_Press_00": "按下",
+  "L_Info_00-T_Info_00": "暂停",
+  "L_Info_01-T_Info_00": "重置镜头"
+ }
+}

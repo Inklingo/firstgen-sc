@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_PointerGuide_00.msbt",
+ "translations": {
+  "000": "隐藏游标",
+  "001": "显示游标"
+ }
+}

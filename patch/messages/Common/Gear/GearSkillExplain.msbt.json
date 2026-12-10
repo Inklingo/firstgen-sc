@@ -1,0 +1,31 @@
+{
+ "schema": 2,
+ "file": "Gear/GearSkillExplain.msbt",
+ "translations": {
+  "Unknown": "在对战中使用装备并累积经验值，即可解锁装备能力。",
+  "Attack_Up": "提升主要武器、次要武器和特殊武器的所有攻击力。",
+  "Defense_Up": "减少受到所有攻击时的伤害。",
+  "MainInk_Save": "减少主要武器的墨汁消耗量。",
+  "SubInk_Save": "减少次要武器的墨汁消耗量。",
+  "InkRecovery_Up": "提升鱿鱼潜行时墨汁槽的回复速度。",
+  "HumanMove_Up": "提升人类状态的移动速度。",
+  "SquidMove_Up": "提升鱿鱼冲刺时的移动速度。",
+  "SpecialIncrease_Up": "提升特殊武器蓄力槽的增加量。",
+  "SpecialTime_Up": "延长有时间限制的特殊武器的持续时间。",
+  "RespawnTime_Save": "缩短玩家阵亡后复活所需的时间。",
+  "RespawnSpecialGauge_Save": "降低玩家阵亡时特殊武器蓄力槽的减少量。",
+  "JumpTime_Save": "缩短超级跳跃的时间。",
+  "BombDistance_Up": "提升炸弹、定点侦测器和毒球的投掷距离。",
+  "StartAllUp": "对战开始后的30秒内，大幅提升人类状态和鱿鱼冲刺时的速度。",
+  "EndAllUp": "从对战结束前的30计数开始墨汁效率及墨汁回复速度会大幅提升。",
+  "MinorityUp": "当我方人数少于敌方时，特殊武器蓄力槽会微幅增加。",
+  "ComeBack": "玩家阵亡后复活的一段时间内，部分能力会大幅提升。",
+  "MarkingCancel": "缩短敌方定点侦测器等暴露位置攻击的效果时间。",
+  "SquidMoveSpatter_Reduction": "于地面进行鱿鱼冲刺时，墨汁不会飞溅，但移动速度会略微降低。",
+  "DeathMarking": "玩家阵亡时，将击倒自己的对手位置告知全体同伴。",
+  "RespawnRadar": "位于开始地点期间，敌方玩家的位置会显示在地图上。",
+  "TrapDetect": "可以发现敌方的墨汁陷阱以及视野外的炸弹。",
+  "EnemyInkEffect_Reduction": "踩到敌方墨汁时，受到的伤害和移动速度下降都会减少。",
+  "SuperJumpSign_Hide": "超级跳跃的落点标记会消失，但跳跃时间会略微延长。"
+ }
+}

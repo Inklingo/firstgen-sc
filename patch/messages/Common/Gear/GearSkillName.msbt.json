@@ -1,0 +1,30 @@
+{
+ "schema": 2,
+ "file": "Gear/GearSkillName.msbt",
+ "translations": {
+  "Attack_Up": "提升攻击力",
+  "Defense_Up": "提升防御力",
+  "MainInk_Save": "提升墨汁效率（主要武器）",
+  "SubInk_Save": "提升墨汁效率（次要武器）",
+  "InkRecovery_Up": "提升墨汁回复力",
+  "HumanMove_Up": "提升人类移动速度",
+  "SquidMove_Up": "提升鱿鱼冲刺速度",
+  "SpecialIncrease_Up": "提升特殊武器增加量",
+  "SpecialTime_Up": "延长特殊武器时间",
+  "RespawnTime_Save": "缩短复活时间",
+  "RespawnSpecialGauge_Save": "降低特殊武器减少量",
+  "JumpTime_Save": "缩短超级跳跃时间",
+  "BombDistance_Up": "提升炸弹投掷距离",
+  "StartAllUp": "最初冲刺",
+  "EndAllUp": "最后冲刺",
+  "MarkingCancel": "标记防护",
+  "SquidMoveSpatter_Reduction": "鱿鱼忍者",
+  "DeathMarking": "怨恨",
+  "RespawnRadar": "起始雷达",
+  "TrapDetect": "炸弹搜索",
+  "EnemyInkEffect_Reduction": "安全鞋",
+  "SuperJumpSign_Hide": "隐身跳跃",
+  "MinorityUp": "逆境强化",
+  "ComeBack": "回归"
+ }
+}

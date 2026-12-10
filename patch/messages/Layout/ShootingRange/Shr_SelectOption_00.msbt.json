@@ -1,0 +1,30 @@
+{
+ "schema": 2,
+ "file": "ShootingRange/Shr_SelectOption_00.msbt",
+ "translations": {
+  "T_Option_00": "镜头选项",
+  "L_Btn_00-T_Btn_00": "设置完成",
+  "L_CameraLevel_00-T_Header_00": "镜头灵敏度",
+  "L_CameraLevel_00-T_Num_00": "-5",
+  "L_CameraLevel_00-T_Num_01": "-4",
+  "L_CameraLevel_00-T_Num_02": "-3",
+  "L_CameraLevel_00-T_Num_03": "-2",
+  "L_CameraLevel_00-T_Num_04": "-1",
+  "L_CameraLevel_00-T_Num_05": "0",
+  "L_CameraLevel_00-T_Num_06": "+1",
+  "L_CameraLevel_00-T_Num_07": "+2",
+  "L_CameraLevel_00-T_Num_08": "+3",
+  "L_CameraLevel_00-T_Num_09": "+4",
+  "L_CameraLevel_00-T_Num_10": "+5",
+  "L_OptionBtn_00-T_Header_00": "{{TAG:1.37.0}}上下操作",
+  "L_OptionBtn_00-T_BtnL_00": "正常",
+  "L_OptionBtn_00-T_BtnR_00": "反转",
+  "L_OptionBtn_01-T_Header_00": "{{TAG:1.37.0}}左右操作",
+  "L_OptionBtn_01-T_BtnL_00": "正常",
+  "L_OptionBtn_01-T_BtnR_00": "反转",
+  "L_OptionBtn_02-T_Header_00": "陀螺仪操作",
+  "L_OptionBtn_02-T_BtnL_00": "开启",
+  "L_OptionBtn_02-T_BtnR_00": "关闭",
+  "L_OptionBtn_00-T_BtnInvalid_00": "陀螺仪操作设为开启时无效"
+ }
+}

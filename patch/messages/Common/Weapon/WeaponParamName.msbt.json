@@ -1,0 +1,14 @@
+{
+ "schema": 2,
+ "file": "Weapon/WeaponParamName.msbt",
+ "translations": {
+  "Range": "射程",
+  "Blaze": "连射力",
+  "Power": "攻击力",
+  "Explosion": "爆发力",
+  "PaintSpeed": "涂墨前进速度",
+  "Weight": "轻巧度",
+  "Charge": "蓄力速度",
+  "Mobility": "机动性"
+ }
+}

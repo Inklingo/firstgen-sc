@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "AmPm.msbt",
+ "translations": {
+  "Am": "AM",
+  "Pm": "PM"
+ }
+}

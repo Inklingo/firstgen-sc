@@ -1,0 +1,9 @@
+{
+ "schema": 2,
+ "file": "Sequence/Cmn_BackBtn_00.msbt",
+ "translations": {
+  "000": "前往广场",
+  "005": "前往大厅",
+  "006": "返回"
+ }
+}

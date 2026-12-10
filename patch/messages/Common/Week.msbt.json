@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Week.msbt",
+ "translations": {
+  "System_Week0": "日",
+  "System_Week1": "一",
+  "System_Week2": "二",
+  "System_Week3": "三",
+  "System_Week4": "四",
+  "System_Week5": "五",
+  "System_Week6": "六"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "VS/VS_Caution_00.msbt",
+ "translations": {
+  "T_Msg_00": "连接状况不稳定。"
+ }
+}

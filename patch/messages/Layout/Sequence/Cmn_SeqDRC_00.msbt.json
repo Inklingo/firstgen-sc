@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "Sequence/Cmn_SeqDRC_00.msbt",
+ "translations": {
+  "L_Btn_00-T_Btn_00": "地图",
+  "L_Btn_01-T_Btn_00": "确认装备",
+  "L_Btn_02-T_Btn_00": "场地信息",
+  "L_Btn_03-T_Btn_00": "选项"
+ }
+}

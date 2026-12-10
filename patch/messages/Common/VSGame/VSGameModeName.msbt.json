@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "VSGame/VSGameModeName.msbt",
+ "translations": {
+  "cRegular": "一般比赛",
+  "cGachi": "真格比赛",
+  "cFest": "祭典比赛",
+  "cPrivate": "私人比赛",
+  "cParty": "双人比赛"
+ }
+}

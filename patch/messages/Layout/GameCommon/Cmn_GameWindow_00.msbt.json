@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "GameCommon/Cmn_GameWindow_00.msbt",
+ "translations": {
+  "T_Wireless_00": "无线通信中"
+ }
+}

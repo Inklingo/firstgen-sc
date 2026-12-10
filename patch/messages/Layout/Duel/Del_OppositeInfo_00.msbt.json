@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_OppositeInfo_00.msbt",
+ "translations": {
+  "T_Info_00": "对手使用了{{TAG:4.8.0}}！"
+ }
+}

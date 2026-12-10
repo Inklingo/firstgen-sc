@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "Mission/Msn_CourseClear_00.msbt",
+ "translations": {
+  "T_Continued_00": "未完待续！",
+  "L_Bonus_00-T_Get_00": "获得10个",
+  "L_Bonus_01-T_Get_00": "获得10个",
+  "T_Bonus_00": "鲑鱼卵奖励！"
+ }
+}

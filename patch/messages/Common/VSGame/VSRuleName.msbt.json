@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "VSGame/VSRuleName.msbt",
+ "translations": {
+  "cPnt": "占地对战",
+  "cVgl": "真格鱼虎对战",
+  "cVar": "真格区域",
+  "cVlf": "真格塔楼"
+ }
+}

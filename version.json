@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "comment": "Base version and display templates. Build channels are resolved by tools/build_version.py; placeholders: {version}, {language}, {hash}.",
+  "version": "1.0.0",
+  "language": "S",
+  "hash_prefix": "",
+  "hash_length": 6,
+  "templates": {
+    "release": "{version}-{language}R",
+    "snapshot": "{hash}-{language}",
+    "modified": "{version}-{language}M",
+    "modified_snapshot": "{hash}-{language}M"
+  }
+}

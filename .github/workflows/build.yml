@@ -1,0 +1,85 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Set one of these in the repository settings:
+      #   secret  ASSETS_BASE_URL  (private bucket / signed gateway)
+      #   variable ASSETS_BASE_URL (public bucket)
+      ASSETS_BASE_URL: ${{ secrets.ASSETS_BASE_URL || vars.ASSETS_BASE_URL }}
+      # Tag builds show the configured version; branch/PR builds show the
+      # commit hash (or -M when the checkout is dirty).
+      BUILD_CHANNEL: ${{ startsWith(github.ref, 'refs/tags/v') && 'release' || 'auto' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch binary assets from OSS
+        run: python tools/fetch_assets.py --dest .
+
+      - name: Build patch
+        run: make build CHANNEL="$BUILD_CHANNEL"
+
+      - name: Verify output
+        run: make verify
+
+      # Upload the directory, not a pre-made zip: upload-artifact zips it
+      # itself. The artifact root will contain content/ so users can extract
+      # it straight into their patch loader.
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: splatoon-zh-hans-patch
+          path: dist
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: splatoon-zh-hans-patch
+          path: artifact
+
+      - name: Package for release
+        run: |
+          cd artifact
+          zip -r ../splatoon-zh-hans-patch.zip content
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: splatoon-zh-hans-patch.zip
+          generate_release_notes: true

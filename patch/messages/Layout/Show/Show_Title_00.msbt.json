@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Show/Show_Title_00.msbt",
+ "translations": {
+  "T_Nintendo_00": "© 2015　Nintendo",
+  "T_Press_00": "Press {{TAG:1.6.0}}+{{TAG:1.7.0}}",
+  "L_eShopBtn_00-T_Btn_00": "{{TAG:1.10.0}}{{TAG:0.2.0}}立即 {{TAG:0.2.1}}{{TAG:0.2.2}}购买！{{TAG:0.2.3}}{{TAG:0.2.4}}{{TAG:0.3.0}}\n（将前往购买画面）{{/TAG:0.3.0}}{{TAG:0.2.5}}",
+  "T_SubTitle_00": "试{{TAG:0.2.0}}{{TAG:0.3.0}}射{{/TAG:0.3.0}}{{TAG:0.2.1}}版",
+  "T_SubTitleRuby_00": "试射版",
+  "L_eShopBtn_00-T_Btn_01": "已购买！\n{{TAG:0.2.0}}非常感谢～{{TAG:0.2.1}}",
+  "T_Demo_00": "Demo"
+ }
+}

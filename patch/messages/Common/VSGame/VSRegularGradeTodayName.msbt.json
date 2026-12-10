@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "VSGame/VSRegularGradeTodayName.msbt",
+ "translations": {
+  "Grade_00": "状态值低",
+  "Grade_01": "状态值中等",
+  "Grade_02": "状态值不错！",
+  "Grade_03": "状态值超棒！！"
+ }
+}

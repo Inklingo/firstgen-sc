@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_MainTV_00.msbt",
+ "translations": {
+  "T_Num_01": "{{TAG:2.7.0}}",
+  "T_Num_00": "{{TAG:2.7.0}}",
+  "L_Timer_00-T_Time_00": "{{TAG:2.1.0}}:{{TAG:2.7.0}}",
+  "T_Extend_00": "时间延长！",
+  "T_1PRec_00": "{{TAG:2.1.0}}{{TAG:0.2.0}}胜{{TAG:0.2.1}}",
+  "T_2PRec_00": "{{TAG:2.1.0}}{{TAG:0.2.0}}胜{{TAG:0.2.1}}",
+  "T_TV_00": "TV"
+ }
+}

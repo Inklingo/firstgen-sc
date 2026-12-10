@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "Weapon/WeaponName_Tank.msbt",
+ "translations": {
+  "Tnk_Simple": "墨汁槽",
+  "Tnk_Msn0Lv0": "墨汁槽 Lv.0",
+  "Tnk_Msn0Lv1": "墨汁槽 Lv.1",
+  "Tnk_Msn0Lv2": "墨汁槽 Lv.2",
+  "Tnk_Msn0Lv3": "墨汁槽 Lv.3"
+ }
+}

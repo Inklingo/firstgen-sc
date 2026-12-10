@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "DuelSetting/Dls_RuleExp_00.msbt",
+ "translations": {
+  "T_Exp_04": "木箱",
+  "T_Exp_03": "气球",
+  "T_Exp_02": "时限",
+  "T_Exp_01": "气球计数",
+  "T_Exp_00": "气球出现点"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 2,
+ "file": "Weapon/WeaponName_Sub.msbt",
+ "translations": {
+  "None": "无",
+  "Bomb_Throw": "斯普拉炸弹",
+  "Bomb_Hold": "吸盘炸弹",
+  "Bomb_Handy": "快速炸弹",
+  "Bomb_Chase": "追踪炸弹",
+  "MarkingBall": "定点侦测器",
+  "TimerTrap": "墨汁陷阱",
+  "Sprinkler": "洒墨器",
+  "Flag": "跳跃信标",
+  "Shield": "斯普拉防护墙",
+  "DevilBall": "毒球",
+  "Bomb_Msn0Lv0": "任务炸弹A Lv.0",
+  "Bomb_Msn0Lv1": "任务炸弹A Lv.1",
+  "Bomb_Msn0Lv2": "任务炸弹A Lv.2",
+  "Bomb_Msn0Lv3": "任务炸弹A Lv.3",
+  "Bomb_Msn1Lv0": "任务炸弹B Lv.0",
+  "Bomb_Msn1Lv1": "任务炸弹B Lv.1",
+  "Bomb_Msn1Lv2": "任务炸弹B Lv.2",
+  "Bomb_Msn1Lv3": "任务炸弹B Lv.3"
+ }
+}

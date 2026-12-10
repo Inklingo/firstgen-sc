@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_ChoseGear_00.msbt",
+ "translations": {
+  "L_BtnL_00-T_Btn_00": "保持当前",
+  "L_BtnR_00-T_Btn_00": "购买！",
+  "T_Text_00": "持有的装备",
+  "T_Text_01": "已预订的装备",
+  "L_GearDeteal_00-T_ExperoenceNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}"
+ }
+}

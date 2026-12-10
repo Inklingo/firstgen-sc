@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Face/FaceName_EyeColor.msbt",
+ "translations": {
+  "Color_00": "茶色",
+  "Color_01": "粉红",
+  "Color_02": "蓝色",
+  "Color_03": "橙色",
+  "Color_04": "绿色",
+  "Color_05": "黑色",
+  "Color_06": "黄色"
+ }
+}

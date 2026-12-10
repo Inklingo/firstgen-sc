@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "GameCommon/Cmn_ReadyGo_00.msbt",
+ "translations": {
+  "L_Ready_00-T_Text_00": "Ready"
+ }
+}

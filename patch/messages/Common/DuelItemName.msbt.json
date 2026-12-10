@@ -1,0 +1,14 @@
+{
+ "schema": 2,
+ "file": "DuelItemName.msbt",
+ "translations": {
+  "Barrier": "防护罩",
+  "Marking": "定点侦测器",
+  "Devil": "毒球",
+  "Tornade": "龙卷风",
+  "SuperJump": "超级跳跃",
+  "PowerUp": "全能力强化",
+  "Sprinkler": "洒墨器",
+  "SuperShot": "超级射击"
+ }
+}

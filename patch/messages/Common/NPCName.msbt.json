@@ -1,0 +1,19 @@
+{
+ "schema": 2,
+ "file": "NPCName.msbt",
+ "translations": {
+  "WeaponShop": "武器子",
+  "AccessoryShop": "小葵",
+  "Kumanomi": "小丑",
+  "ClothesShop": "越前",
+  "ShoesShop": "阿龙",
+  "Vender": "丹尼",
+  "Shiso": "1号",
+  "Lemon": "2号",
+  "Atarime": "鱼干司令",
+  "WamonA": "？？？",
+  "WamonB": "DJ芥末章鱼将军",
+  "AmiiboIdolA": "小拟",
+  "AmiiboIdolB": "小萤"
+ }
+}

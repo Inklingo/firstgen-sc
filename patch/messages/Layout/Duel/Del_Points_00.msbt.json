@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_Points_00.msbt",
+ "translations": {
+  "000": "＋{{TAG:2.0.0}}",
+  "001": "－{{TAG:2.0.0}}"
+ }
+}

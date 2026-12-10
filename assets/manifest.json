@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "comment": "Binary inputs are not redistributed with this repository. They are downloaded from the URL in ASSETS_BASE_URL (repo secret/variable) and verified by SHA-256 before building.",
+  "files": [
+    {
+      "path": "fonts/DFZongyi-SC-Otf-W9.otf",
+      "size": 1839784,
+      "sha256": "c4013dad0246c0811afa2db07299e7bc3cce5a0f020f2c680c9d0fe374582e27"
+    },
+    {
+      "path": "fonts/SourceHanSansSC-Heavy.otf",
+      "size": 17614484,
+      "sha256": "6374b11bc4c2cd4bd7be1a1d64cf5047906c8a6a025c64e023c6792e50ba985e"
+    },
+    {
+      "path": "fonts/BlitzBold.otf",
+      "size": 282068,
+      "sha256": "bd277c5a407ccd454d1bac06e192615fb5d179e1a620c3e48ecbce7bc161d0f3"
+    },
+    {
+      "path": "game/content/Font/BmpFont_JP.szs",
+      "size": 2331469,
+      "sha256": "0c7d7b6384f57896419ddaf8ab29425f76e993632536a9aa7f8c522e5c40278b"
+    },
+    {
+      "path": "game/content/Message/CommonMsg_JPja.szs",
+      "size": 110524,
+      "sha256": "260524efd715193c2b7222a88116892cf682ba0484e8d9d0d267b043495020bd"
+    },
+    {
+      "path": "game/content/Message/LayoutMsg_JPja.szs",
+      "size": 42951,
+      "sha256": "5cc5198d6b0c267e2aca33e86f2be5437939dbc14483abc66b1e0193c2c80b9e"
+    },
+    {
+      "path": "game/content/Pack/Layout.pack",
+      "size": 24041486,
+      "sha256": "b8b661818114052acced6119834c6beddb49a58e72152038f2a8fd39b2b34bab"
+    }
+  ]
+}

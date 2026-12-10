@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "WorldMap/Wdm_MainDRC_00.msbt",
+ "translations": {
+  "L_Btn_01-T_Btn_00": "神秘档案",
+  "L_Btn_00-T_Btn_00": "强化能力",
+  "L_BackBtn_00_T_Back_00": "前往尚兴市",
+  "T_Msg_00": "触碰{{TAG:0.3.0}}{{ICON:E1A4.0}}{{/TAG:0.3.0}}图标即可{{TAG:0.3.1}}超级跳跃{{/TAG:0.3.1}}！"
+ }
+}

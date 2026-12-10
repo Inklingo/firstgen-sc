@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Mission/Msn_amiiboTimer_00.msbt",
+ "translations": {
+  "L_Timer_00-T_Time_00": "{{TAG:2.1.0}}:{{TAG:2.7.0}}"
+ }
+}

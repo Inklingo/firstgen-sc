@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Show/Show_ThankYou_00.msbt",
+ "translations": {
+  "L_ThankYou_00-T_Text_00": "Thank you for playing!",
+  "T_Message_00": "后续内容请期待正式版！"
+ }
+}

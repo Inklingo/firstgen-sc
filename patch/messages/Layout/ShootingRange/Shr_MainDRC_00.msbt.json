@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "ShootingRange/Shr_MainDRC_00.msbt",
+ "translations": {
+  "L_InkResetBtn_00-T_Btn_00": "涂墨重置",
+  "L_Btn_00-T_Btn_00": "镜头选项"
+ }
+}

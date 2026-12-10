@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "VS/VS_MainDRC_00.msbt",
+ "translations": {
+  "L_PlayerBtn_00-T_Signal_00": "来这里！",
+  "L_RespawnBtn_00-T_Btn_00": "开始地点"
+ }
+}

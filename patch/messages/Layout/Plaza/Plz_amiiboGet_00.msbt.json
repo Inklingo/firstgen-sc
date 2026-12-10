@@ -1,0 +1,11 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_amiiboGet_00.msbt",
+ "translations": {
+  "T_Get_00": "获得！",
+  "L_Gear_00-T_ExperoenceNum_00": "{{TAG:2.3.0}}/{{TAG:2.3.1}}",
+  "L_Money_00-TextBox_00": "通关奖励",
+  "T_MiniGameMsg_00": "获得了小游戏！\n{{TAG:0.2.0}}（可以在广场的游戏机上玩哦）{{TAG:0.2.1}}",
+  "T_OldPic_00": "获得了设计图！\n{{TAG:0.2.0}}（拿去武器店吧）{{TAG:0.2.1}}"
+ }
+}

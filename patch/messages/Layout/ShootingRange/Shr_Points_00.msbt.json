@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "ShootingRange/Shr_Points_00.msbt",
+ "translations": {
+  "T_Num_00": "{{TAG:2.2.0}}.{{TAG:2.0.0}}"
+ }
+}

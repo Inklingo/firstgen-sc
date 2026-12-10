@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_GetShell_00.msbt",
+ "translations": {
+  "T_Msg_00": "本次称号",
+  "T_SubMsg_00": "祭典T恤已归还！",
+  "T_Num_00": "{{TAG:0.2.0}}× {{TAG:0.2.1}}{{TAG:2.1.0}}",
+  "T_Get_00": "获得了{{TAG:0.3.0}}超级蝾螺{{/TAG:0.3.0}}！"
+ }
+}

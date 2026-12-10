@@ -1,0 +1,25 @@
+{
+ "schema": 2,
+ "file": "VSResult/VS_Result_00.msbt",
+ "translations": {
+  "000": "胜利奖励！",
+  "001": "完胜！",
+  "T_Win_00": "WIN!",
+  "L_Bonus_00T_NumUnit_00": "+{{TAG:2.3.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "T_Lose_00": "LOSE...",
+  "T_NumUnit_00": "{{TAG:2.3.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_Meter_00-T_PlayerTeamShadow_00": "我方队伍",
+  "L_Meter_00-T_PlayerTeam_00": "我方队伍",
+  "L_Meter_00-T_PlayerPercent_00": "{{TAG:2.1.0}}.{{TAG:2.0.0}}{{TAG:0.2.0}}%{{TAG:0.2.1}}",
+  "L_Meter_00-T_PlayerNumUnit_01": "{{TAG:2.4.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_Meter_00-T_PlayerNumUnit_00": "{{TAG:2.4.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_Meter_00-T_PlayerNumCount_00": "{{TAG:2.1.0}}{{TAG:0.2.0}}计数{{TAG:0.2.1}}",
+  "L_Meter_00-T_OppsiteTeamShadow_00": "对方队伍",
+  "L_Meter_00-T_OppsiteTeam_00": "对方队伍",
+  "L_Meter_00-T_OppsitePercent_00": "{{TAG:2.1.0}}.{{TAG:2.0.0}}{{TAG:0.2.0}}%{{TAG:0.2.1}}",
+  "L_Meter_00-T_OppositeNumUnit_01": "{{TAG:2.4.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_Meter_00-T_OppositeNumUnit_00": "{{TAG:2.4.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_Meter_00-T_OppositeNumCount_00": "{{TAG:2.1.0}}{{TAG:0.2.0}}计数{{TAG:0.2.1}}",
+  "L_Meter_00-T_knockout_00": "完胜！"
+ }
+}

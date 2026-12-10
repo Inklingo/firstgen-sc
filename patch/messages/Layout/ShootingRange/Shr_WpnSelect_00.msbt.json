@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "ShootingRange/Shr_WpnSelect_00.msbt",
+ "translations": {
+  "T_SoldOut_00": "已持有",
+  "L_ItemDetail_00-T_Sub_00": "次要武器",
+  "L_ItemDetail_00-T_Super_00": "特殊武器",
+  "L_Back_00_T_Back_00": "关闭",
+  "L_KeyIcon_00-T_Info_00": "切换显示",
+  "T_Lock_00": "Lock",
+  "T_New_00": "NEW!",
+  "L_ItemDetail_00-T_TotalScore_01": "{{TAG:2.5.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_ItemDetail_00-T_TotalScore_00": "累计涂墨面积"
+ }
+}

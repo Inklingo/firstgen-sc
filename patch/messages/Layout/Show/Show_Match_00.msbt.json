@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "Show/Show_Match_00.msbt",
+ "translations": {
+  "T_Wait_00": "募集中……",
+  "T_MatchinNow_00": "所谓占地对战",
+  "T_MatchinNow_01": "用墨汁涂满地面，\n扩大占地！",
+  "T_GameStart_00": "对战即将开始！",
+  "T_MatchinNow_02": "结束时占地更\n多的队伍获胜！",
+  "T_MatchinNow_03": "仔细查看Wii U GamePad的地\n图确认同伴和对手的占地！",
+  "T_MatchinNum_00": "1",
+  "T_MatchinNum_01": "2",
+  "T_MatchinNum_02": "3"
+ }
+}

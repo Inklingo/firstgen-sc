@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "fonts": {
+  "art_main": "DFZongyi-SC-Otf-W9.otf",
+  "art_fallback": "SourceHanSansSC-Heavy.otf",
+  "art_msg": "SourceHanSansSC-Heavy.otf",
+  "latin": "BlitzBold.otf"
+ },
+ "planes": {
+  "GambitMain": {
+   "font": "art_main",
+   "fallback": "art_fallback",
+   "latin_font": "latin",
+   "size": 44,
+   "stroke": 2,
+   "stroke_alpha": 128,
+   "baseline": 50,
+   "latin_size": 48,
+   "latin_baseline": 54,
+   "latin_stroke": 2,
+   "x0": 0,
+   "gw": 44,
+   "cw": 41,
+   "keep_all_non_kanji": true,
+   "cjk_mode": "fixed",
+   "cjk_anchor": 0
+  },
+  "GambitMsg": {
+   "font": "art_msg",
+   "latin_font": "latin",
+   "size": 24,
+   "stroke": 2,
+   "stroke_alpha": 128,
+   "baseline": 30,
+   "latin_size": 30,
+   "latin_baseline": 32,
+   "latin_stroke": 2,
+   "x0": -2,
+   "gw": 28,
+   "cw": 25,
+   "keep_all_non_kanji": true,
+   "cjk_offset": 2,
+   "cjk_mode": "natural"
+  },
+  "GambitL": {
+   "font": "art_main",
+   "fallback": "art_fallback",
+   "latin_font": "latin",
+   "size": 98,
+   "stroke": 6,
+   "stroke_alpha": 128,
+   "baseline": 115,
+   "latin_size": 104,
+   "latin_baseline": 119,
+   "latin_stroke": 6,
+   "x0": -3,
+   "gw": 100,
+   "cw": 97,
+   "keep_all_non_kanji": false,
+   "replace_latin": true,
+   "message_sources": [
+    "Common/VSGame/VSGameModeName.msbt",
+    "Common/VSGame/VSStageName.msbt",
+    "Common/VSGame/VSRuleName.msbt",
+    "Common/Mission/MissionName.msbt"
+   ],
+   "cjk_mode": "fixed",
+   "cjk_anchor": -3
+  }
+ },
+ "glyph_overrides": "glyph_overrides.json"
+}

@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "file": "RankFesta.msbt",
+ "translations": {
+  "Rank_Boy_00": "普通的{{TAG:4.3.0}}男孩",
+  "Rank_Boy_01": "真诚的{{TAG:4.3.0}}男孩",
+  "Rank_Boy_02": "超级{{TAG:4.3.0}}男孩",
+  "Rank_Boy_03": "魅力{{TAG:4.3.0}}男孩",
+  "Rank_Boy_04": "永恒的{{TAG:4.3.0}}男孩",
+  "Rank_Girl_00": "普通的{{TAG:4.3.0}}女孩",
+  "Rank_Girl_01": "真诚的{{TAG:4.3.0}}女孩",
+  "Rank_Girl_02": "超级{{TAG:4.3.0}}女孩",
+  "Rank_Girl_03": "魅力{{TAG:4.3.0}}女孩",
+  "Rank_Girl_04": "永恒的{{TAG:4.3.0}}女孩"
+ }
+}

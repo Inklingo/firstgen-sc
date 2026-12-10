@@ -1,0 +1,13 @@
+{
+ "schema": 2,
+ "file": "Customize/Cst_ToShootingRange_00.msbt",
+ "translations": {
+  "L_BtnL_00-T_Btn_00": "取消",
+  "L_BtnR_00-T_Btn_00": "试射！",
+  "L_WeaponDetail_00-T_Sub_00": "次要武器",
+  "L_WeaponDetail_00-T_Super_00": "特殊武器",
+  "T_Message_00": "要试射这把武器吗？",
+  "L_WeaponDetail_00-T_TotalScore_01": "{{TAG:2.5.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}",
+  "L_WeaponDetail_00-T_TotalScore_00": "累计涂墨面积"
+ }
+}

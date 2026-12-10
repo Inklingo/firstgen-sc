@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Mission/Msn_CheckPoint_00.msbt",
+ "translations": {
+  "T_CheckPoint_00": "关卡点！",
+  "T_LastCheckPoint_00": "最终关卡点！"
+ }
+}

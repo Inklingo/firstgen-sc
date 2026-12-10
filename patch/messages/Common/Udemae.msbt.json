@@ -1,0 +1,17 @@
+{
+ "schema": 2,
+ "file": "Udemae.msbt",
+ "translations": {
+  "Udemae_00": "C-",
+  "Udemae_01": "C",
+  "Udemae_02": "C+",
+  "Udemae_03": "B-",
+  "Udemae_04": "B",
+  "Udemae_05": "B+",
+  "Udemae_06": "A-",
+  "Udemae_07": "A",
+  "Udemae_08": "A+",
+  "Udemae_09": "S",
+  "Udemae_10": "S+"
+ }
+}

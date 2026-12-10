@@ -1,0 +1,9 @@
+{
+ "schema": 2,
+ "file": "Mission/MissionNo.msbt",
+ "translations": {
+  "Extra": "{{ICON:E1A2.0}}{{TAG:2.0.0}}",
+  "Boss": "{{ICON:E1A1.0}}{{TAG:2.0.0}}",
+  "Normal": "{{TAG:2.7.0}}"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "schema": 2,
+ "file": "VSResult/VS_Result_02.msbt",
+ "translations": {
+  "000": "WIN!",
+  "001": "LOSE...",
+  "010": "+{{TAG:2.1.0}}",
+  "011": "-{{TAG:2.1.0}}",
+  "100": "技术提升!!",
+  "101": "技术下降……",
+  "T_Ex_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "T_JoinNum_00": "+{{TAG:2.0.0}}",
+  "T_Udemae_00": "技术",
+  "T_WinLose_00": "WIN!",
+  "T_WinLoseNum_00": "+{{TAG:2.0.0}}",
+  "T_RankUpDown_00": "获得新称号！！",
+  "T_Max_00": "MAX!",
+  "T_PontClear_00": "获得了{{TAG:2.2.0}}{{TAG:0.2.0}}p{{TAG:0.2.1}}\n通关！",
+  "T_FesPoint_00": "祭典点数"
+ }
+}

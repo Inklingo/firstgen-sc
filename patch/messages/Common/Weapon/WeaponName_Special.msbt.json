@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "Weapon/WeaponName_Special.msbt",
+ "translations": {
+  "None": "无",
+  "SuperShot": "超级射击",
+  "BigLaser": "喇叭镭射",
+  "Tornado": "龙卷风",
+  "Barrier": "防护罩",
+  "FreeBombs": "炸弹连发",
+  "KingSquid": "大王乌贼",
+  "AllMarking": "超级侦测器",
+  "Shachihoko": "真格鱼虎"
+ }
+}

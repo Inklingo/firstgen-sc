@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "WorldMap/Wdm_MissionInfo_00.msbt",
+ "translations": {
+  "T_BossClose_00": "电池鲶鱼不足！"
+ }
+}

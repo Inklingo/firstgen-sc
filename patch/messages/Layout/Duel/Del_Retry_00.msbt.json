@@ -1,0 +1,9 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_Retry_00.msbt",
+ "translations": {
+  "L_Btn_00-T_Btn_00": "再战",
+  "L_Btn_01-T_Btn_00": "交换手柄后再战",
+  "L_Btn_02-T_Btn_00": "返回武器选择"
+ }
+}

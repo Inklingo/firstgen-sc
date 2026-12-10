@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "file": "Match/Mth_CustomizeTV_00.msbt",
+ "translations": {
+  "L_ItemBtn_00-T_New_00": "NEW!",
+  "L_CustomIconBtn_00-T_Category_00": "武器",
+  "L_CustomIconBtn_00-T_New_00": "NEW!",
+  "L_CustomIconBtn_01-T_Category_00": "头部装备",
+  "L_CustomIconBtn_02-T_Category_00": "服装",
+  "L_CustomIconBtn_03-T_Category_00": "鞋子",
+  "L_Back_00-T_Back_00": "返回",
+  "L_KeyIcon_00-T_Info_00": "切换显示",
+  "L_Rstick_00-T_Rotation_00": "旋转",
+  "L_KeyIcon_02-T_Info_00": "返回"
+ }
+}

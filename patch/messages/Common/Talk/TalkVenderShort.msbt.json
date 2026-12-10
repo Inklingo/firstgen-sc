@@ -1,0 +1,12 @@
+{
+ "schema": 2,
+ "file": "Talk/TalkVenderShort.msbt",
+ "translations": {
+  "Talk_020": "那么，有什么事？",
+  "Talk_070": "要购买这个吗？",
+  "Talk_230": "要重新附加装备能力吗？",
+  "Talk_231": "装备能力重新附加好了。",
+  "Talk_260": "要增加插槽吗？",
+  "Talk_261": "插槽已经帮你增加了。"
+ }
+}

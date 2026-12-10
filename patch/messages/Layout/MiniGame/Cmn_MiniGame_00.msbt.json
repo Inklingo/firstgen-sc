@@ -1,0 +1,20 @@
+{
+ "schema": 2,
+ "file": "MiniGame/Cmn_MiniGame_00.msbt",
+ "translations": {
+  "T_ZRBtn_00": "蓄力跳跃",
+  "T_Lstick_00": "空中移动",
+  "T_Start_00": "{{TAG:1.9.0}} START",
+  "T_Lstick_01": "选择曲目",
+  "T_ZLBtn_01": "切换模式",
+  "T_ZRBtn_01": "播放 / 停止",
+  "T_XBtn_01": "打击乐",
+  "T_Lstick_03": "方向盘",
+  "T_ZLBtn_03": "漂移",
+  "T_Lstick_02": "移动 / 攻击方向",
+  "T_ZRBtn_02": "跳跃 / 攻击",
+  "T_ZRBtn_03": "油门",
+  "T_Plus_00": "暂停",
+  "T_BBtn_00": "前往广场"
+ }
+}

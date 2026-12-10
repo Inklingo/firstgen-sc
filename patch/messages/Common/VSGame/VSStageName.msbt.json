@@ -1,0 +1,22 @@
+{
+ "schema": 2,
+ "file": "VSGame/VSStageName.msbt",
+ "translations": {
+  "Crank00": "十路通高架桥下",
+  "Warehouse00": "箱鲀仓库",
+  "SeaPlant00": "潮目油田",
+  "UpDown00": "龙鱼商场",
+  "SkatePark00": "B巴斯公园",
+  "Athletic00": "鲑坝",
+  "Amida00": "花鱼码头",
+  "Maze00": "水云农园",
+  "Tuzura00": "带鱼停车场",
+  "Ruins00": "葱鲔鱼煤矿场",
+  "Kaisou00": "真鲭跨海大桥",
+  "Jyoheki00": "比目鱼住宅区",
+  "Pivot00": "金眼鲷美术馆",
+  "Office00": "凤尾鱼游戏",
+  "Quarry00": "鱼酱矿山",
+  "Hiagari00": "鬼头刀SPA度假区"
+ }
+}

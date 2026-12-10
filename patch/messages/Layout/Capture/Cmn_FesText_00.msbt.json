@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Capture/Cmn_FesText_00.msbt",
+ "translations": {
+  "L_FesText_00-T_FesDays_00": "{{TAG:4.6.0}} - {{TAG:4.6.1}} 举办！"
+ }
+}

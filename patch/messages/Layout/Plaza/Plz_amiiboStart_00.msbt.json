@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_amiiboStart_00.msbt",
+ "translations": {
+  "T_Msg_00": "请将amiibo靠近{{TAG:0.2.0}}{{ICON:E1A3.0}}{{TAG:0.2.1}}",
+  "T_Again_00": "重试"
+ }
+}

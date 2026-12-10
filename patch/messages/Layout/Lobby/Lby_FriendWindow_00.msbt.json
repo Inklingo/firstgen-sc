@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Lobby/Lby_FriendWindow_00.msbt",
+ "translations": {
+  "T_Msg_00": "在《斯普拉遁》中，\n可以加入好友正在参加的互联网对战！\n在{{TAG:1.13.0}}中从好友列表登记好友，\n或者从Miiverse登记好友吧！"
+ }
+}

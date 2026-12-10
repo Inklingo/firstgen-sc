@@ -1,0 +1,20 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_amiiboChallenge_00.msbt",
+ "translations": {
+  "000": "用滚筒挑战！",
+  "001": "用蓄力狙击枪挑战！",
+  "002": "在墨汁量限制下挑战！",
+  "003": "不穿英雄装挑战！",
+  "004": "限制时间 {{TAG:2.1.0}}:{{TAG:2.7.0}}",
+  "005": "用大王乌贼挑战！",
+  "L_Left_00-T_Btn_00": "取消",
+  "L_Right_00-T_Btn_00": "挑战！",
+  "T_Money_00": "通关奖励",
+  "T_MiniGame_00": "小游戏",
+  "L_Info_00-T_Info_00": "更换其他amiibo",
+  "L_Money_00-TextBox_00": "通关奖励",
+  "T_NumStage_01": "?",
+  "T_Rule_00": "挑战条件"
+ }
+}

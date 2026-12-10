@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "Lobby/Lby_WalkThrough_00.msbt",
+ "translations": {
+  "T_StageHeader_00": "场地",
+  "T_RuleHeader_00": "规则"
+ }
+}

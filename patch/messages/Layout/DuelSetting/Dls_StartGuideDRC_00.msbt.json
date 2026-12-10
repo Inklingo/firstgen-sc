@@ -1,0 +1,12 @@
+{
+ "schema": 2,
+ "file": "DuelSetting/Dls_StartGuideDRC_00.msbt",
+ "translations": {
+  "T_Msg_01": "正在等待对手的控制器连接",
+  "T_Press_00": "{{TAG:0.2.0}}Press{{TAG:0.2.1}} {{TAG:1.6.0}}+{{TAG:1.7.0}} {{TAG:0.2.2}}{{TAG:0.2.3}}",
+  "T_VS_00": "VS",
+  "L_SGWindow_00-T_Header_00": "{{TAG:0.3.0}}{{TAG:0.2.0}}对战道场{{TAG:0.2.1}}{{/TAG:0.3.0}}",
+  "L_SGWindow_00-T_Exp_00": "对战道场可以和好友两人进行１对１对战。\n使用{{TAG:1.38.0}}操作的人请看着手边的画面，\n另一个人则连接手柄，看着电视进行对战。",
+  "L_SGWindow_00-T_TV_00": "TV"
+ }
+}

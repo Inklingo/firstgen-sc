@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "GameCommon/Cmn_CountDownFinish_00.msbt",
+ "translations": {
+  "000": "Finish!",
+  "001": "Finish!"
+ }
+}

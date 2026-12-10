@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "file": "Plaza/Plz_MainTV_00.msbt",
+ "translations": {
+  "L_PlayerStatus_00-L_FesRank_00-T_RankNum_00": "{{TAG:2.1.0}}/{{TAG:2.1.1}}",
+  "L_PlayerStatus_00-L_FesRank_00-T_Vote_00": "前往{{TAG:0.3.0}}祭典投票{{/TAG:0.3.0}}！",
+  "L_PlayerStatus_00-L_Rank_00-T_RankHeader_00": "等级",
+  "L_PlayerStatus_00-L_Rank_00-T_Rank_00": "{{TAG:2.1.0}}",
+  "L_PlayerStatus_00-L_Rank_00-T_RankNum_00": "{{TAG:2.4.0}}/{{TAG:2.4.1}}",
+  "L_PlayerStatus_00-L_Udemae_00-T_UdemaeHeader_00": "技术",
+  "L_PlayerStatus_00-L_Udemae_00-T_UdemaNum_00": "{{TAG:2.1.0}}",
+  "L_PlayerStatus_00-L_FesRank_00-T_Max_00": "MAX",
+  "L_PlayerStatus_00-L_Rank_00-T_Max_00": "MAX"
+ }
+}

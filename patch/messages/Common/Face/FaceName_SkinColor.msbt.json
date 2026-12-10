@@ -1,0 +1,12 @@
+{
+ "schema": 2,
+ "file": "Face/FaceName_SkinColor.msbt",
+ "translations": {
+  "Color_00": "白色",
+  "Color_01": "普通",
+  "Color_02": "棕色",
+  "Color_03": "黑色",
+  "Color_04": "蓝色",
+  "Color_05": "红色"
+ }
+}

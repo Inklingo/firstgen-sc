@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "DuelSetting/Dls_SelectStage_00.msbt",
+ "translations": {
+  "L_KeyIconText_00-T_Info_00": "确认规则",
+  "T_Rule_00": "单挑气球对战"
+ }
+}

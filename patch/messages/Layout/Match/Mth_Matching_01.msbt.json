@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "file": "Match/Mth_Matching_01.msbt",
+ "translations": {
+  "000": "请选择规则和场地",
+  "001": "房主正在选择规则和场地",
+  "010": "随机",
+  "T_Wait_00": "募集中……",
+  "L_MiiName_00-T_Rank_00": "等级",
+  "L_MiiName_00-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_01-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_02-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_03-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_04-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_05-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_06-T_RankNum_00": "{{TAG:2.1.0}}",
+  "L_MiiName_07-T_RankNum_00": "{{TAG:2.1.0}}",
+  "T_Start_00": "对战即将开始！",
+  "T_Progress_00": "正在等待好友……",
+  "L_StartBtn_00-T_Btn_00": "成员已定！",
+  "T_B_00": "Bravo队",
+  "T_Start_01": "对战即将开始！",
+  "T_A_00": "Alpha队",
+  "T_RuleHeader_00": "规则",
+  "T_StageHeader_00": "场地",
+  "L_StartBtn_01-T_Btn_00": "准备好了吗？",
+  "L_CustomizeBtn_00-T_Info_00": "自定义",
+  "L_StartBtn_01-T_Btn_01": "OK！",
+  "T_RuleHeader_01": "规则",
+  "T_StageHeader_01": "场地",
+  "L_CancelBtn_00-T_Info_00": "取消"
+ }
+}

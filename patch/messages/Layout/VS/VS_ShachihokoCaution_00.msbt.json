@@ -1,0 +1,8 @@
+{
+ "schema": 2,
+ "file": "VS/VS_ShachihokoCaution_00.msbt",
+ "translations": {
+  "000": "离我方阵地过近！",
+  "001": "真格鱼虎禁止入侵区域"
+ }
+}

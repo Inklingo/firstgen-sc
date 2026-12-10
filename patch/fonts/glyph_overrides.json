@@ -1,0 +1,5 @@
+{
+ "schema": 1,
+ "comment": "Per-plane manual tweaks. Example: {\"GambitMain\": {\"中\": {\"dx\": 0, \"dy\": -1}}}",
+ "planes": {}
+}

@@ -1,0 +1,18 @@
+{
+ "schema": 2,
+ "file": "Lobby/Lby_FriendList_00.msbt",
+ "translations": {
+  "010": "创建私人比赛",
+  "011": "组建小队",
+  "L_Btn_00-T_Joinable_00": "可会合",
+  "L_Btn_01-T_Joinable_00": "可会合",
+  "L_Btn_02-T_Joinable_00": "可会合",
+  "L_Btn_03-T_Joinable_00": "可会合",
+  "L_Btn_04-T_Joinable_00": "可会合",
+  "L_Btn_05-T_Joinable_00": "可会合",
+  "L_Btn_06-T_Joinable_00": "可会合",
+  "L_Btn_07-T_Joinable_00": "可会合",
+  "L_Btn_08-T_Joinable_00": "可会合",
+  "L_Btn_09-T_Joinable_00": "可会合"
+ }
+}

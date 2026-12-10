@@ -1,0 +1,10 @@
+{
+ "schema": 2,
+ "file": "MiniGameName.msbt",
+ "translations": {
+  "cJump": "鱿鱼跳跃",
+  "cVBall": "鱿鱼球",
+  "cRace": "鱿鱼竞速",
+  "cJukeBox": "鱿鱼电台"
+ }
+}

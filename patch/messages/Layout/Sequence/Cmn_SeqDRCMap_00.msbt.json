@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "file": "Sequence/Cmn_SeqDRCMap_00.msbt",
+ "translations": {
+  "L_BalloonBtn_00-T_Btn_00": "大厅",
+  "L_BalloonBtn_01-T_Btn_00": "{{TAG:0.2.0}}蛸壶山谷{{TAG:0.2.1}}",
+  "L_BalloonBtn_02-T_Btn_00": "广场",
+  "L_BalloonBtn_03-T_Btn_00": "武器店",
+  "L_BalloonBtn_04-T_Btn_00": "服装店",
+  "L_BalloonBtn_05-T_Btn_00": "鞋店",
+  "L_BalloonBtn_06-T_Btn_00": "头部装备店",
+  "L_CstBtn_00-T_Btn_00": "{{TAG:1.46.0}}自定义",
+  "L_BalloonBtn_07-T_Btn_00": "{{TAG:0.2.0}}对战道场{{TAG:0.2.1}}",
+  "T_Shop_00": "海龙王百货"
+ }
+}

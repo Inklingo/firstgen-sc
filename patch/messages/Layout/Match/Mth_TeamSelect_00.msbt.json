@@ -1,0 +1,16 @@
+{
+ "schema": 2,
+ "file": "Match/Mth_TeamSelect_00.msbt",
+ "translations": {
+  "000": "随意",
+  "001": "Alpha",
+  "002": "Bravo",
+  "010": "随机",
+  "020": "????????",
+  "L_Btn_00-T_Btn_00": "队伍已定！",
+  "T_RuleHeader_00": "规则",
+  "T_StageHeader_00": "场地",
+  "T_Message_00": "房主正在决定队伍",
+  "T_Message_01": "请选择队伍"
+ }
+}

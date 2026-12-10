@@ -1,0 +1,22 @@
+{
+ "schema": 2,
+ "file": "VS/VS_MainTV_00.msbt",
+ "translations": {
+  "L_Timer_00-T_Time_00": "{{TAG:2.0.0}}:{{TAG:2.7.0}}",
+  "L_SuperGauge_00-T_Max_00": "蓄力完成！",
+  "T_Balloon_00": "危险！",
+  "T_VS_00": "VS",
+  "L_PaintNumbers_00-T_Unit_00": "p",
+  "L_SuperGauge_00-T_Press_00": "按下",
+  "T_Signal_00": "来这里",
+  "T_Signal_01": "赞",
+  "T_Rest_00": "剩余",
+  "T_Rest_01": "剩余",
+  "T_Rest_02": "剩余",
+  "T_Rest_03": "剩余",
+  "L_AreaAddTime_00-T_NumAdditional_00": "＋{{TAG:2.1.0}}",
+  "L_AreaAddTime_01-T_NumAdditional_00": "＋{{TAG:2.1.0}}",
+  "T_Extend_00": "时间延长！",
+  "L_Info_00-T_Info_00": "放弃"
+ }
+}

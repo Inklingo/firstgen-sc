@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Duel/Del_VisualGuidance_00.msbt",
+ "translations": {
+  "T_Msg_00": "请用{{TAG:1.14.0}}操作"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "schema": 2,
+ "file": "Show/Show_MainDRCText_00.msbt",
+ "translations": {
+  "T_Advice_00": "{{TAG:0.3.0}}{{ICON:E1A5.0}}{{/TAG:0.3.0}}{{TAG:0.3.1}}触碰{{/TAG:0.3.1}}图标即可\n{{TAG:0.3.2}}超级跳跃{{/TAG:0.3.2}}到同伴身边！"
+ }
+}
